@@ -8,40 +8,40 @@ Responde con tus propias palabras.
 
 1. ¿Qué significa repetir instrucciones en programación?
 
-Respuesta:
+Respuesta: Significa ejecutar un mismo bloque de código varias veces sin tener que escribirlo repetidamente.
 
 2. ¿Qué es un ciclo while?
 
-Respuesta:
+Respuesta: Es una estructura que repite un bloque de código mientras una condición sea verdadera.
 
 3. ¿Qué significa la condición dentro de un while?
 
-Respuesta:
+Respuesta: Es la expresión que se evalúa en cada repetición y determina si el ciclo continúa o se detiene.
 
 4. ¿Por qué es importante cambiar una variable dentro del while?
 
-Respuesta:
+Respuesta: Porque permite que la condición cambie en algún momento y el ciclo termine, evitando ejecuciones infinitas.
 
 5. ¿Qué es un ciclo infinito?
 
-Respuesta:
+Respuesta: Es un ciclo que nunca termina porque su condición siempre se mantiene verdadera.
 
 6. ¿Qué hace el comando npm run practicar?
 
-Respuesta:
+Respuesta: Ejecuta un script definido dentro del archivo package.json con el nombre "practicar".
 
 7. ¿Dónde está definido el comando practicar?
 
-Respuesta:
+Respuesta: Está definido en el archivo package.json dentro de la sección "scripts".
 
 8. ¿Qué diferencia hay entre node archivo.js y npm run practicar?
 
-Respuesta:
+Respuesta: node archivo.js ejecuta directamente un archivo, mientras que npm run practicar ejecuta un script configurado en package.json, que puede incluir uno o varios comandos.
 
 9. ¿Cómo puede servir un while para revisar varias fuentes de información?
 
-Respuesta:
+Respuesta: Permite recorrer una lista de fuentes y evaluarlas una por una hasta completar la revisión.
 
 10. ¿Cómo puede relacionarse un ciclo con el seguimiento de propuestas comunitarias?
 
-Respuesta:
+Respuesta: Porque permite revisar continuamente el estado de varias propuestas, actualizando su progreso de manera ordenada y repetitiva.
